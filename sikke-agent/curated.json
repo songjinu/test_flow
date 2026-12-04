@@ -1,0 +1,727 @@
+{
+  "curated": [
+    {
+      "name": "test-server",
+      "command": [
+        "python3",
+        "../mcp-skills-test/server.py"
+      ],
+      "verdict": "selected",
+      "reason": "수동 테스트 완료: read_calendar/add_task + 스킬 daegu-ktx/g-cash 전부 정상 동작",
+      "tools": [
+        "read_calendar",
+        "add_task"
+      ],
+      "curated_at": "2026-12-03",
+      "log": "turns_test_server2.jsonl"
+    },
+    {
+      "name": "filesystem",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/tmp/mcp-fs"
+      ],
+      "verdict": "selected",
+      "reason": "16개 도구 중 15개 테스트, 전부 정상 동작",
+      "tools": [
+        "read_file",
+        "read_text_file",
+        "read_media_file",
+        "read_multiple_files",
+        "write_file",
+        "append_file",
+        "edit_file",
+        "create_directory",
+        "list_directory",
+        "list_directory_with_sizes",
+        "directory_tree",
+        "move_file",
+        "copy_file",
+        "search_files",
+        "get_file_info",
+        "list_allowed_directories"
+      ],
+      "curated_at": "2026-12-03",
+      "log": "turns_filesystem4.jsonl"
+    },
+    {
+      "name": "memory",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "verdict": "conditional",
+      "reason": "9개 도구 중 7개 테스트, 기능 전부 정상. 스킬이 없어서 특정 용도에만 추천",
+      "tools": [
+        "create_entities",
+        "create_relations",
+        "add_observations",
+        "delete_entities",
+        "delete_observations",
+        "delete_relations",
+        "read_graph",
+        "search_nodes",
+        "open_nodes"
+      ],
+      "curated_at": "2026-12-03",
+      "log": "turns_memory.jsonl"
+    },
+    {
+      "name": "sequential-thinking",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "verdict": "selected",
+      "reason": "3단계 추론 호출 검증, thoughtNumber 증가 확인",
+      "tools": [
+        "sequentialthinking"
+      ],
+      "curated_at": "2026-12-03",
+      "log": "turns_seqthink.jsonl"
+    },
+    {
+      "name": "@mokei/mcp-sqlite",
+      "command": [
+        "npx",
+        "-y",
+        "@mokei/mcp-sqlite"
+      ],
+      "verdict": "selected",
+      "reason": "도구들이 정상 동작하며 SQLite의 기본 CRUD 작업을 처리하는 데 적합함",
+      "tools": [
+        "sqlite_all",
+        "sqlite_get",
+        "sqlite_run"
+      ],
+      "curated_at": "2026-12-03 07:13:30",
+      "log": "turns_queue_007__mokei_mcp-sqlite.jsonl"
+    },
+    {
+      "name": "db-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "db-mcp"
+      ],
+      "verdict": "selected",
+      "reason": "서버 정보 조회, 상태 확인, 설정 변경 등 기본 관리 기능이 정상 동작하며 데이터베이스 모니터링에 적합함",
+      "tools": [
+        "server_info",
+        "server_health",
+        "list_adapters",
+        "sqlite_server_config"
+      ],
+      "curated_at": "2026-12-03 07:25:53",
+      "log": "turns_queue_015_db-mcp.jsonl"
+    },
+    {
+      "name": "dscr-loan-calculator-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "dscr-loan-calculator-mcp"
+      ],
+      "verdict": "selected",
+      "reason": "모든 금융 계산 도구가 정상 동작하며 부동산 대출 분석에 특화된 전문 기능을 제공합니다.",
+      "tools": [
+        "calculate_dscr",
+        "max_loan_for_target_dscr",
+        "rent_needed_for_target_dscr",
+        "compare_scenarios",
+        "amortization_summary"
+      ],
+      "curated_at": "2026-12-03 07:52:32",
+      "log": "turns_queue_018_dscr-loan-calculator-mcp.jsonl"
+    },
+    {
+      "name": "paycheck-calculator-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "paycheck-calculator-mcp"
+      ],
+      "verdict": "selected",
+      "reason": "모든 급여/세금 계산 도구가 정상 동작하며 주별 비교, 연봉-시급 변환 등 실용적 기능을 제공합니다.",
+      "tools": [
+        "calculate_take_home_pay",
+        "compare_states_take_home",
+        "salary_to_hourly",
+        "hourly_to_salary",
+        "get_federal_tax_brackets"
+      ],
+      "curated_at": "2026-12-03 07:54:03",
+      "log": "turns_queue_019_paycheck-calculator-mcp.jsonl"
+    },
+    {
+      "name": "sample-aws-pricing-calculator-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "sample-aws-pricing-calculator-mcp"
+      ],
+      "verdict": "conditional",
+      "reason": "핵심 기능은 정상 동작하지만 export_estimate 도구가 불안정해 내보내기 작업이 필요한 경우 주의가 필요함",
+      "tools": [
+        "get_server_info",
+        "search_services",
+        "get_service_fields",
+        "create_estimate",
+        "add_service",
+        "validate_estimate",
+        "export_estimate",
+        "build_estimate",
+        "import_estimate",
+        "get_estimate_cost"
+      ],
+      "curated_at": "2026-12-03 07:57:48",
+      "log": "turns_queue_020_sample-aws-pricing-calculator-mcp.jsonl"
+    },
+    {
+      "name": "@retiform/calculator-mcp-server",
+      "command": [
+        "npx",
+        "-y",
+        "@retiform/calculator-mcp-server"
+      ],
+      "verdict": "selected",
+      "reason": "수학/통계 도구들이 모두 정상 동작하며 과학 계산 및 데이터 분석에 강력한 기능을 제공합니다.",
+      "tools": [
+        "calculate",
+        "derivative",
+        "simplify",
+        "solve",
+        "integral",
+        "symbolic_integral",
+        "stats_describe",
+        "stats_correlation",
+        "stats_regression",
+        "stats_confidence_interval",
+        "matrix_add",
+        "matrix_multiply",
+        "matrix_transpose"
+      ],
+      "curated_at": "2026-12-03 08:00:53",
+      "log": "turns_queue_021__retiform_calculator-mcp-server.jsonl"
+    },
+    {
+      "name": "agency.kesey/pretrip",
+      "command": [
+        "npx",
+        "-y",
+        "pretrip-mcp"
+      ],
+      "verdict": "conditional",
+      "reason": "get_coverage는 정상 동작하지만 scan_content는 API 키 설정 필요로 용도 제한",
+      "tools": [
+        "scan_content",
+        "get_coverage"
+      ],
+      "curated_at": "2026-12-03 08:03:11",
+      "log": "turns_queue_023_agency_kesey_pretrip.jsonl"
+    },
+    {
+      "name": "ddg-mcp-search",
+      "command": [
+        "npx",
+        "-y",
+        "ddg-mcp-search"
+      ],
+      "verdict": "conditional",
+      "reason": "fetch_content는 정상 동작하지만 search 기능이 고장나 검색 용도로는 사용 불가. 특정 URL 내용 스크래핑이 필요한 경우에만 추천.",
+      "tools": [
+        "search",
+        "fetch_content"
+      ],
+      "curated_at": "2026-12-03 08:05:53",
+      "log": "turns_queue_025_ddg-mcp-search.jsonl"
+    },
+    {
+      "name": "gpa-calculator-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "gpa-calculator-mcp"
+      ],
+      "verdict": "selected",
+      "reason": "모든 도구가 정상 동작하며 학점 계산, 성적 변환, 학업 계획 수립에 특화되어 사용자에게 유용함",
+      "tools": [
+        "calculate_gpa",
+        "convert_grade",
+        "convert_gpa_scale",
+        "needed_on_final",
+        "weighted_grade",
+        "target_gpa_planner",
+        "plan_courses",
+        "list_scales"
+      ],
+      "curated_at": "2026-12-03 08:08:10",
+      "log": "turns_queue_026_gpa-calculator-mcp.jsonl"
+    },
+    {
+      "name": "@notionhq/notion-mcp-server",
+      "command": [
+        "npx",
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
+      "verdict": "conditional",
+      "reason": "도구는 인증 토큰 설정 시 정상 동작 가능하지만 현재는 401 오류로 인해 사용 제한됨",
+      "tools": [
+        "API-get-user",
+        "API-get-users",
+        "API-get-self",
+        "API-post-search",
+        "API-get-block-children",
+        "API-patch-block-children",
+        "API-retrieve-a-block",
+        "API-update-a-block",
+        "API-delete-a-block",
+        "API-retrieve-a-page",
+        "API-patch-page",
+        "API-post-page",
+        "API-retrieve-a-page-property",
+        "API-retrieve-a-comment",
+        "API-create-a-comment",
+        "API-query-data-source",
+        "API-retrieve-a-data-source",
+        "API-update-a-data-source",
+        "API-create-a-data-source",
+        "API-list-data-source-templates",
+        "API-retrieve-a-database",
+        "API-move-page",
+        "API-retrieve-page-markdown",
+        "API-update-page-markdown"
+      ],
+      "curated_at": "2026-12-03 08:10:05",
+      "log": "turns_queue_027__notionhq_notion-mcp-server.jsonl"
+    },
+    {
+      "name": "@ericthered926/duckduckgo-mcp-server",
+      "command": [
+        "npx",
+        "-y",
+        "@ericthered926/duckduckgo-mcp-server"
+      ],
+      "verdict": "conditional",
+      "reason": "뉴스 검색은 정상 동작하지만 일반 웹 검색이 제한적으로 작동합니다.",
+      "tools": [
+        "duckduckgo_web_search",
+        "duckduckgo_news_search"
+      ],
+      "curated_at": "2026-12-03 08:12:12",
+      "log": "turns_queue_029__ericthered926_duckduckgo-mcp-server.jsonl"
+    },
+    {
+      "name": "@ui5/mcp-server",
+      "command": [
+        "npx",
+        "-y",
+        "@ui5/mcp-server"
+      ],
+      "verdict": "conditional",
+      "reason": "가이드라인/버전 정보 제공은 가능하지만 프로젝트 작업 도구가 경로 설정 없이 동작하지 않아 특정 용도에 제한적임",
+      "tools": [
+        "get_guidelines",
+        "run_ui5_linter",
+        "get_api_reference",
+        "get_project_info",
+        "create_ui5_app",
+        "get_version_info",
+        "get_integration_cards_guidelines",
+        "create_integration_card",
+        "run_manifest_validation",
+        "get_typescript_conversion_guidelines"
+      ],
+      "curated_at": "2026-12-03 08:17:13",
+      "log": "turns_queue_031__ui5_mcp-server.jsonl"
+    },
+    {
+      "name": "pokemon-vgc-calc-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "pokemon-vgc-calc-mcp"
+      ],
+      "verdict": "selected",
+      "reason": "calculateDamage 도구가 정상 동작하며 포켓몬 전투 시뮬레이션 및 전략 계획에 유용함",
+      "tools": [
+        "calculateDamage"
+      ],
+      "curated_at": "2026-12-03 08:18:48",
+      "log": "turns_queue_032_pokemon-vgc-calc-mcp.jsonl"
+    },
+    {
+      "name": "@pipeworx/mcp-datecalc",
+      "command": [
+        "npx",
+        "-y",
+        "@pipeworx/mcp-datecalc"
+      ],
+      "verdict": "selected",
+      "reason": "날짜 계산 및 캘린더 정보 제공 도구가 정상 동작하며 UTC 기반 작업에 유용함",
+      "tools": [
+        "date_diff",
+        "add_duration",
+        "date_info"
+      ],
+      "curated_at": "2026-12-03 08:29:38",
+      "log": "turns_queue_035__pipeworx_mcp-datecalc.jsonl"
+    },
+    {
+      "name": "mcp-server-weather",
+      "command": [
+        "npx",
+        "-y",
+        "mcp-server-weather"
+      ],
+      "verdict": "selected",
+      "reason": "기상 경고 및 예보 도구가 정상 동작하며 날씨 정보가 필요한 사용자에게 유용함",
+      "tools": [
+        "get_alerts",
+        "get_forecast"
+      ],
+      "curated_at": "2026-12-03 08:32:19",
+      "log": "turns_queue_038_mcp-server-weather.jsonl"
+    },
+    {
+      "name": "@j0hanz/filesystem-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "@j0hanz/filesystem-mcp"
+      ],
+      "verdict": "conditional",
+      "reason": "루트 디렉터리 설정 없이 파일 시스템 접근이 불가능하며, FS_ALLOWED_DIRS 또는 --allow-cwd 옵션으로 설정 후 사용해야 함",
+      "tools": [
+        "create",
+        "delete",
+        "diff",
+        "edit",
+        "list",
+        "move",
+        "patch",
+        "read",
+        "replace_text",
+        "list_roots",
+        "search_text",
+        "find_files",
+        "stat",
+        "undo"
+      ],
+      "curated_at": "2026-12-03 18:10:09",
+      "log": "turns_queue_050__j0hanz_filesystem-mcp.jsonl"
+    },
+    {
+      "name": "fast-filesystem-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "fast-filesystem-mcp"
+      ],
+      "verdict": "selected",
+      "reason": "모든 핵심 파일 시스템 작업 도구가 정상 동작하며, 사용자 친화적인 기능을 제공합니다.",
+      "tools": [
+        "fast_list_allowed_directories",
+        "fast_read_file",
+        "fast_read_multiple_files",
+        "fast_write_file",
+        "fast_large_write_file",
+        "fast_list_directory",
+        "fast_get_file_info",
+        "fast_create_directory",
+        "fast_search_files",
+        "fast_search_code",
+        "fast_get_directory_tree",
+        "fast_get_disk_usage",
+        "fast_find_large_files",
+        "fast_edit_block",
+        "fast_safe_edit",
+        "fast_edit_multiple_blocks",
+        "fast_edit_blocks",
+        "fast_extract_lines",
+        "fast_copy_file",
+        "fast_move_file",
+        "fast_delete_file",
+        "fast_batch_file_operations",
+        "fast_compress_files",
+        "fast_extract_archive",
+        "fast_sync_directories"
+      ],
+      "curated_at": "2026-12-03 18:17:27",
+      "log": "turns_queue_051_fast-filesystem-mcp.jsonl"
+    },
+    {
+      "name": "@aikidosec/mcp",
+      "command": [
+        "npx",
+        "-y",
+        "@aikidosec/mcp"
+      ],
+      "verdict": "conditional",
+      "reason": "Aikido API 키가 설정되지 않아 현재 모든 도구가 동작하지 않지만, 적절한 인증 토큰을 설정하면 보안 이슈 관리 기능을 사용할 수 있습니다.",
+      "tools": [
+        "aikido_issues_list",
+        "aikido_scan_paths",
+        "aikido_full_scan",
+        "aikido_login",
+        "aikido_ignore_issue",
+        "aikido_unignore_issue",
+        "aikido_snooze_issue",
+        "aikido_unsnooze_issue",
+        "aikido_adjust_issue_severity",
+        "aikido_oss_dependency_scan",
+        "aikido_workspaces_list",
+        "aikido_deep_review",
+        "aikido_deep_review_status"
+      ],
+      "curated_at": "2026-12-03 18:23:44",
+      "log": "turns_queue_055__aikidosec_mcp.jsonl"
+    },
+    {
+      "name": "@pipeworx/mcp-github",
+      "command": [
+        "npx",
+        "-y",
+        "@pipeworx/mcp-github"
+      ],
+      "verdict": "selected",
+      "reason": "모든 도구가 정상 동작하며 GitHub 데이터 분석 및 프로젝트 탐색에 특화된 기능을 제공합니다.",
+      "tools": [
+        "search_repos",
+        "get_repo",
+        "list_repo_issues",
+        "github_get_user",
+        "github_list_user_repos",
+        "get_file_contents",
+        "search_code",
+        "get_releases",
+        "list_commits",
+        "github_trending_repos"
+      ],
+      "curated_at": "2026-12-03 18:54:47",
+      "log": "turns_queue_064__pipeworx_mcp-github.jsonl"
+    },
+    {
+      "name": "@kurvcygnus/github-fetcher",
+      "command": [
+        "npx",
+        "-y",
+        "@kurvcygnus/github-fetcher"
+      ],
+      "verdict": "selected",
+      "reason": "GitHub API 툴셋이 포괄적이고 설정 오류 없이 정상 동작하는 것으로 보임",
+      "tools": [
+        "github_rate_limit",
+        "github_repo",
+        "github_tree",
+        "github_file",
+        "github_file_grep",
+        "github_files",
+        "github_readme",
+        "github_commits",
+        "github_commit",
+        "github_branches",
+        "github_labels",
+        "github_issue",
+        "github_issues",
+        "github_pr",
+        "github_prs",
+        "github_release",
+        "github_releases",
+        "github_search_repos",
+        "github_search_code",
+        "github_search_issues",
+        "github_search_users",
+        "github_trending",
+        "github_workflows",
+        "github_workflow_runs",
+        "github_workflow_run",
+        "github_api_get",
+        "github_repo_health",
+        "github_capabilities",
+        "github_pin_ref",
+        "github_compare_repos",
+        "github_user",
+        "github_user_repos",
+        "github_user_starred",
+        "github_user_events",
+        "github_user_health",
+        "github_languages",
+        "github_contributors",
+        "github_stargazers",
+        "github_repo_activity",
+        "github_repos",
+        "github_compare_refs",
+        "github_doctor",
+        "github_release_diff",
+        "github_batch_activity"
+      ],
+      "curated_at": "2026-12-03 19:00:15",
+      "log": "turns_queue_065__kurvcygnus_github-fetcher.jsonl"
+    },
+    {
+      "name": "github-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "github-mcp"
+      ],
+      "verdict": "conditional",
+      "reason": "add 도구는 정상 동작하지만 list_issues 도구는 GitHub 인증 미설정으로 에러 발생. 수학 연산 용도로만 추천.",
+      "tools": [
+        "add",
+        "list_issues"
+      ],
+      "curated_at": "2026-12-03 19:46:07",
+      "log": "turns_queue_079_github-mcp.jsonl"
+    },
+    {
+      "name": "@mantine/mcp-server",
+      "command": [
+        "npx",
+        "-y",
+        "@mantine/mcp-server"
+      ],
+      "verdict": "selected",
+      "reason": "모든 도구가 정상 동작하며 Mantine 라이브러리 문서/개발자 도구로 유용함",
+      "tools": [
+        "search_docs",
+        "get_item_doc",
+        "get_item_props",
+        "list_items",
+        "get_api"
+      ],
+      "curated_at": "2026-12-03 20:04:55",
+      "log": "turns_queue_088__mantine_mcp-server.jsonl"
+    },
+    {
+      "name": "@pipeworx/mcp-intact",
+      "command": [
+        "npx",
+        "-y",
+        "@pipeworx/mcp-intact"
+      ],
+      "verdict": "selected",
+      "reason": "도구가 정상 동작하며 단백질-단백질 상호작용 데이터 조회에 특화되어 생물학 연구에 유용함",
+      "tools": [
+        "find_interactions",
+        "interaction_count"
+      ],
+      "curated_at": "2026-12-03 20:11:35",
+      "log": "turns_queue_091__pipeworx_mcp-intact.jsonl"
+    },
+    {
+      "name": "proofmark-demo-server",
+      "command": [
+        "npx",
+        "-y",
+        "proofmark-demo-server"
+      ],
+      "verdict": "selected",
+      "reason": "read_file과 list_dir 도구가 정상 동작하며 파일 시스템 접근 기능을 제공합니다.",
+      "tools": [
+        "read_file",
+        "list_dir"
+      ],
+      "curated_at": "2026-12-03 21:07:08",
+      "log": "turns_queue_112_proofmark-demo-server.jsonl"
+    },
+    {
+      "name": "@pipeworx/mcp-disney",
+      "command": [
+        "npx",
+        "-y",
+        "@pipeworx/mcp-disney"
+      ],
+      "verdict": "selected",
+      "reason": "디즈니 캐릭터 데이터베이스 검색/조회/브라우징에 최적화된 도구들이 정상 동작하며, 캐릭터 정보 및 출연작 데이터를 효과적으로 제공합니다.",
+      "tools": [
+        "disney_search_characters",
+        "disney_get_character",
+        "disney_list_characters"
+      ],
+      "curated_at": "2026-12-03 23:36:35",
+      "log": "turns_queue_122__pipeworx_mcp-disney.jsonl"
+    },
+    {
+      "name": "omnisql-mcp",
+      "command": [
+        "npx",
+        "-y",
+        "omnisql-mcp",
+        "--stdio"
+      ],
+      "verdict": "conditional",
+      "reason": "데이터베이스 연결이 필요하지만 현재는 연결이 없어 설정 후에야 사용 가능",
+      "tools": [
+        "list_connections",
+        "get_connection_info",
+        "execute_query",
+        "get_table_schema",
+        "export_data",
+        "test_connection",
+        "get_database_stats",
+        "list_tables",
+        "append_insight",
+        "list_insights",
+        "explain_query",
+        "compare_schemas",
+        "get_pool_stats",
+        "list_databases",
+        "get_table_stats",
+        "read_result",
+        "read_result_cell",
+        "read_export"
+      ],
+      "curated_at": "2026-12-04 00:55:35",
+      "log": "turns_queue_145_omnisql-mcp.jsonl"
+    },
+    {
+      "name": "@uniquedivine/mcp-slack",
+      "command": [
+        "npx",
+        "-y",
+        "@uniquedivine/mcp-slack"
+      ],
+      "verdict": "conditional",
+      "reason": "Slack 연동 도구는 토큰/쿠키 미설정으로 동작하지 않지만, 문서에 명시된 설정 절차를 완료하면 사용 가능",
+      "tools": [
+        "slack_token_status",
+        "slack_health_check",
+        "slack_refresh_tokens",
+        "slack_list_conversations",
+        "slack_conversations_history",
+        "slack_get_full_conversation",
+        "slack_search_messages",
+        "slack_users_info",
+        "slack_send_message",
+        "slack_delete_message",
+        "slack_delete_message_unsafe",
+        "slack_update_message",
+        "slack_update_message_unsafe",
+        "slack_get_thread",
+        "slack_list_users",
+        "slack_add_reaction",
+        "slack_remove_reaction",
+        "slack_conversations_mark",
+        "slack_conversations_unreads",
+        "slack_users_search",
+        "slack_workflow_save",
+        "slack_workflows",
+        "slack_smart_search",
+        "slack_catch_me_up",
+        "slack_triage",
+        "slack_admin_delete_message",
+        "mcp_info"
+      ],
+      "curated_at": "2026-12-04 00:58:31",
+      "log": "turns_queue_152__uniquedivine_mcp-slack.jsonl"
+    }
+  ],
+  "synced_from": "/home/hatch/workspace/sikke-agent/mcp-investigate/curated.json"
+}
