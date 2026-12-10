@@ -488,6 +488,10 @@
     .airport-step-time { color: var(--pine-2); font-weight: 800; white-space: nowrap; }
     .airport-tip { margin: 14px 0 0; color: var(--muted); font-size: .88rem; }
     .airport-tip strong { color: var(--ink); }
+    .airport-step small, .airport-tip, .fare-row small, .booking-list p { overflow-wrap: anywhere; }
+    .sign { display: inline-block; padding: 1px 7px; margin: 0 1px; border-radius: 6px; background: color-mix(in srgb, var(--pine) 13%, transparent); color: var(--pine); font-weight: 700; font-size: .96em; letter-spacing: .02em; white-space: nowrap; }
+    .field-note { margin: 14px 0 0; padding: 10px 13px; background: color-mix(in srgb, var(--vermilion) 7%, transparent); border-left: 3px solid var(--vermilion); font-size: .86rem; line-height: 1.6; }
+    .field-note b { color: var(--vermilion); }
     .transit-card h3 { margin: 4px 0 14px; font-size: 1.3rem; }
     .fare-list { border-top: 1px solid var(--line); }
     .fare-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; padding: 11px 0; border-bottom: 1px dashed var(--line); align-items: start; }
@@ -965,16 +969,16 @@
           </div>
           <ul class="booking-list">
             <li><span class="booking-mark">1</span><div><b>12.12 09:45 · 하네다 도착</b><p>NH862 김포→하네다. 입국·수하물 수령.</p></div></li>
-            <li><span class="booking-mark">2</span><div><b>12.12 10:30경 · 하네다 → 시나가와</b><p>게이큐 2번 승강장(시나가와 방면 쾌특·특급), 약 15분. 스이카 승차.</p></div></li>
-            <li><span class="booking-mark">3</span><div><b>12.12 · 시나가와 → 아키하바라</b><p>JR 환승 개찰구를 스이카로 통과 → 1번(야마노테선) 또는 4번(게이힌도호쿠선 쾌속) 승강장, 약 14~20분.</p></div></li>
+            <li><span class="booking-mark">2</span><div><b>12.12 10:30경 · 하네다 → 시나가와</b><p>입국 로비 2층에서 <span class="sign">京急線</span> 표지판을 따라 2번선 개찰 통과 → 지하 2층 2번 승강장. 品川 방면 쾌특·특급, 약 13~15분. 스이카 승차.</p></div></li>
+            <li><span class="booking-mark">3</span><div><b>12.12 · 시나가와 → 아키하바라</b><p>2번선 하차 → <span class="sign">JR線 のりかえ口</span>에서 스이카 그대로 통과 → 1번(야마노테 내선 東京·上野) 또는 4번(게이힌도호쿠 北行 大宮) 승강장, 약 11~14분.</p></div></li>
             <li><span class="booking-mark">4</span><div><b>12.12 12:00경 · 숙소에 짐 맡기기</b><p>Fit Inn Akihabara. 정식 체크인은 15:00부터.</p></div></li>
-            <li><span class="booking-mark">5</span><div><b>12.13 11:00 · 아키하바라 → 도쿄역</b><p>JR 야마노테선·게이힌도호쿠선 약 5분. 스이카 승차.</p></div></li>
+            <li><span class="booking-mark">5</span><div><b>12.13 11:00 · 아키하바라 → 도쿄역</b><p>3번(야마노테 외선 東京·品川)·4번(게이힌도호쿠 南行 東京) 승강장, 2정거장 약 4~5분. 도쿄역 5·6번 승강장 도착.</p></div></li>
             <li><span class="booking-mark">6</span><div><b>12.13 13:27 · 도쿄역 → 아타미</b><p>코다마 829, 11호차 5-A·5-B·5-C. 예약 완료, QR 티켓으로 탑승.</p></div></li>
             <li><span class="booking-mark">7</span><div><b>12.13 14:10 · 아타미 도착 → 후루야</b><p>도보 약 13분 또는 택시 약 4분. 15:00 체크인.</p></div></li>
             <li><span class="booking-mark">8</span><div><b>12.14 · 아타미 관광</b><p>도보·시내버스·택시 개별 결제. 예약할 표 없음.</p></div></li>
             <li><span class="booking-mark">9</span><div><b>12.15 11:00 · 후루야 체크아웃</b><p>아타미역 근처에서 점심.</p></div></li>
             <li><span class="booking-mark">10</span><div><b>12.15 15:02 · 아타미 → 시나가와</b><p>코다마 824, 11호차 5-A·5-B·5-C. 예약 완료, QR 티켓으로 탑승.</p></div></li>
-            <li><span class="booking-mark">11</span><div><b>12.15 16:10경 · 시나가와 → 하네다 T3</b><p>게이큐선. 스이카 또는 애플페이 터치로 승차.</p></div></li>
+            <li><span class="booking-mark">11</span><div><b>12.15 16:10경 · 시나가와 → 하네다 T3</b><p>신칸센 21·22번 승강장 → <span class="sign">新幹線 のりかえ口</span> → <span class="sign">京急線 のりかえ</span> 게이트 → 1번 승강장(羽田空港 방면) 쾌특·특급, 약 13~18분. 스이카·애플페이.</p></div></li>
             <li><span class="booking-mark">12</span><div><b>12.15 20:00 · 하네다 출발</b><p>NH867 하네다→김포, 22:30 도착. 세관 스캔은 체크인 전에 마친다.</p></div></li>
           </ul>
         </article>
@@ -989,11 +993,12 @@
                   <div class="airport-route-meta"><strong>40–45분</strong><small>약 ¥500</small></div>
                 </div>
                 <div class="airport-steps" aria-label="게이큐선 경유 이동 순서">
-                  <div class="airport-step"><span class="airport-step-number">1</span><div><b>하네다공항 → 시나가와</b><small>게이큐 2번 승강장 · 스이카 승차 · 약 ¥300</small></div><span class="airport-step-time">약 15분</span></div>
-                  <div class="airport-step"><span class="airport-step-number">2</span><div><b>시나가와에서 환승</b><small>JR 환승 개찰구에서 스이카 그대로 통과</small></div><span class="airport-step-time">환승 1회</span></div>
-                  <div class="airport-step"><span class="airport-step-number">3</span><div><b>시나가와 → 아키하바라</b><small>1번(야마노테선)·4번(게이힌도호쿠선 쾌속) 승강장 · 스이카 승차 · 약 ¥200</small></div><span class="airport-step-time">약 20분</span></div>
+                  <div class="airport-step"><span class="airport-step-number">1</span><div><b>하네다 T3 → 시나가와</b><small>입국 로비 2층 <span class="sign">京急線</span> 표지판 → 2번선 개찰 → 지하 2층 2번 승강장, 品川 방면 쾌특·특급 · 스이카 · 약 ¥300</small></div><span class="airport-step-time">약 13–15분</span></div>
+                  <div class="airport-step"><span class="airport-step-number">2</span><div><b>시나가와에서 JR 환승</b><small>2번선 하차 → 에스컬레이터로 올라가 왼쪽으로 → 다시 내려가면 <span class="sign">JR線 のりかえ口</span>, 스이카 그대로 통과</small></div><span class="airport-step-time">약 1분</span></div>
+                  <div class="airport-step"><span class="airport-step-number">3</span><div><b>시나가와 → 아키하바라</b><small>1번(야마노테 내선 東京·上野 방면)·4번(게이힌도호쿠 北行 大宮 방면) 승강장 · 스이카 · 약 ¥200</small></div><span class="airport-step-time">약 11–14분</span></div>
                 </div>
                 <p class="airport-tip"><strong>가장 단순한 기본 경로.</strong> 시나가와에서 한 번만 갈아타면 된다.</p>
+                <p class="field-note"><b>승강장 주의</b> 2번선 개찰은 입국 로비와 같은 2층에 있어 짐을 들고 계단을 오갈 필요가 없다. 반대로 1번선(羽田空港第1·第2터미널 방면) 개찰은 지하 2층에 따로 있고 개찰 안에서 이어지지 않으니, 京急線 표지판의 2번 표시를 확인하고 들어간다.</p>
               </div>
               <div class="airport-route">
                 <div class="airport-route-head">
@@ -1009,11 +1014,25 @@
               </div>
             </div>
           </article>
-          <article class="transit-card"><div class="route-day">DAY 2 · 12.13 일</div><h3>아키하바라 → 도쿄역 → 아타미</h3><div class="route-flow"><span>아키하바라</span><span>야마노테선 약 5분</span><span>도쿄역</span><span>히카리·고다마</span><span>아타미</span><span>후루야</span></div><div class="fare-list"><div class="fare-row"><div><b>아키하바라 → 도쿄역 · 야마노테선·게이힌도호쿠선</b><small>약 5분 · 스이카 승차</small></div><strong>스이카</strong></div><div class="fare-row"><div><b>도카이도 신칸센 · 코다마 829</b><small>도쿄역 13:27 출발 · 아타미 14:10 도착 · 11호차 5-A·5-B·5-C</small></div><strong>예약 완료 · ¥12,210</strong></div></div></article>
-          <article class="transit-card wide"><div class="route-day">DAY 4 · 12.15 화</div><h3>아타미 → 시나가와 → 하네다 T3</h3><div class="route-flow"><span>후루야 체크아웃</span><span>아타미</span><span>신칸센</span><span>시나가와</span><span>게이큐</span><span>하네다 T3</span></div><div class="fare-list"><div class="fare-row"><div><b>아타미 → 시나가와 · 코다마 824</b><small>15:02 출발 · 15:40 도착 · 11호차 5-A·5-B·5-C</small></div><strong>예약 완료 · ¥11,610</strong></div><div class="fare-row"><div><b>시나가와 → 하네다 T3</b><small>게이큐 · 공항 도착 16:10경</small></div><strong>스이카·애플페이</strong></div></div></article>
+          <article class="transit-card"><div class="route-day">DAY 2 · 12.13 일</div><h3>아키하바라 → 도쿄역 → 아타미</h3><div class="route-flow"><span>아키하바라</span><span>JR 2정거장</span><span>도쿄역</span><span>히카리·고다마</span><span>아타미</span><span>후루야</span></div>
+            <div class="airport-steps" aria-label="아키하바라에서 도쿄역 신칸센 승강장까지 이동 순서">
+              <div class="airport-step"><span class="airport-step-number">1</span><div><b>아키하바라 JR 개찰 → 3·4번 승강장</b><small>2층 승강장 · 3번 야마노테 외선(東京·品川 방면) / 4번 게이힌도호쿠 南行(東京·大船 방면)</small></div><span class="airport-step-time">2정거장</span></div>
+              <div class="airport-step"><span class="airport-step-number">2</span><div><b>도쿄역 5·6번 승강장 도착</b><small>에스컬레이터로 1층 중앙통로 → <span class="sign">八重洲</span> 방면으로 직진</small></div><span class="airport-step-time">약 4–5분</span></div>
+              <div class="airport-step"><span class="airport-step-number">3</span><div><b>신칸센 환승</b><small>1층 통로 끝 <span class="sign">新幹線 のりかえ口</span> 가운데 中央のりかえ口(東海道·山陽) → QR 티켓으로 14~19번 승강장</small></div><span class="airport-step-time">도보 5–7분</span></div>
+            </div>
+            <p class="field-note"><b>시간 계산</b> 13:27 출발이면 12:50까지 新幹線のりかえ口를 통과해 두면 여유가 있다. QR 티켓은 화면 밝기를 올려 두면 개찰이 빠르다.</p>
+            <div class="fare-list"><div class="fare-row"><div><b>아키하바라 → 도쿄역 · 야마노테·게이힌도호쿠</b><small>3·4번 승강장 · 약 4~5분 · 스이카 승차</small></div><strong>스이카</strong></div><div class="fare-row"><div><b>도카이도 신칸센 · 코다마 829</b><small>도쿄역 13:27 출발 · 아타미 14:10 도착 · 11호차 5-A·5-B·5-C · QR 티켓</small></div><strong>예약 완료 · ¥12,210</strong></div></div></article>
+          <article class="transit-card wide"><div class="route-day">DAY 4 · 12.15 화</div><h3>아타미 → 시나가와 → 하네다 T3</h3><div class="route-flow"><span>후루야 체크아웃</span><span>아타미</span><span>신칸센</span><span>시나가와</span><span>게이큐</span><span>하네다 T3</span></div>
+            <div class="airport-steps" aria-label="시나가와에서 하네다 T3까지 이동 순서">
+              <div class="airport-step"><span class="airport-step-number">1</span><div><b>시나가와 신칸센 도착 · 21·22번 승강장</b><small>上り 승강장 → <span class="sign">新幹線 のりかえ口</span>(南·北)로 나와 2층 콘코스로 올라간다</small></div><span class="airport-step-time">15:40</span></div>
+              <div class="airport-step"><span class="airport-step-number">2</span><div><b>게이큐 환승 게이트 → 1번 승강장</b><small>高輪구치 쪽으로 이동 → <span class="sign">京急線 のりかえ</span> 개찰 통과 → 1번 승강장(羽田空港 방면)</small></div><span class="airport-step-time">도보 8–10분</span></div>
+              <div class="airport-step"><span class="airport-step-number">3</span><div><b>하네다 T3 도착</b><small>쾌특 13분 · 특급·급행 15–18분 · 스이카·애플페이 터치</small></div><span class="airport-step-time">16:05–16:15</span></div>
+            </div>
+            <p class="field-note"><b>승강장 주의</b> 시나가와 京急 1번선이 羽田空港·横浜 방면, 2번선은 泉岳寺·浅草 방면이다. 승강장 표시의 <span class="sign">羽田空港</span> 를 확인하고, 三崎口·横浜 행이 먼저 와도 타지 않는다.</p>
+            <div class="fare-list"><div class="fare-row"><div><b>아타미 → 시나가와 · 코다마 824</b><small>15:02 출발 · 15:40 도착 · 11호차 5-A·5-B·5-C · QR 티켓</small></div><strong>예약 완료 · ¥11,610</strong></div><div class="fare-row"><div><b>시나가와 → 하네다 T3</b><small>게이큐 1번선 · 공항 도착 16:05~16:15 · 20:00 출발편까지 여유</small></div><strong>스이카·애플페이</strong></div></div></article>
         </div>
         <div class="transport-notes">
-          <div class="mini-card"><b>스이카</b><p>JR은 스이카로 개찰을 그대로 통과하고, 게이큐·도쿄 메트로는 스이카와 애플페이 둘 다 된다. 1인당 2,000엔쯤 충전해 두면 나흘 시내 이동에 충분하다. 지호는 하네다 3터미널 도착로비 2층 모노레일 개찰 옆 Welcome Suica 발매기(6:45~20:00)에서 사서 충전한다.</p></div>
+          <div class="mini-card"><b>스이카</b><p>JR은 스이카로 개찰을 그대로 통과하고, 게이큐·도쿄 메트로는 스이카와 애플페이 둘 다 된다. 게이큐↔JR 환승 개찰(のりかえ口)은 IC카드로 그대로 지나가면 두 회사 운임이 한 번에 정산되고, 종이 승차권은 옆 창구에서 정산한다. 1인당 2,000엔쯤 충전해 두면 나흘 시내 이동에 충분하다. 지호는 하네다 3터미널 도착로비 2층 모노레일 개찰 옆 Welcome Suica 발매기(6:45~20:00)에서 사서 충전한다.</p></div>
           <div class="mini-card"><b>SmartEX</b><p>13일 도쿄역→아타미는 코다마 829로, 15일 아타미→시나가와는 코다마 824로 예약 완료(15:02→15:40). QR 티켓으로 탑승한다.</p><a class="btn ghost" href="http://smart-ex.jp/en/product/plan/service/" target="_blank" rel="noopener">SmartEX 가입·예약 ↗</a></div>
           <div class="mini-card"><b>큰 짐</b><p>후루야로 이동할 때 캐리어 수를 줄이면 역과 객차 안 이동이 편하다. 큰 짐이 있으면 수하물 공간 포함 좌석을 확인한다.</p></div>
           <div class="mini-card"><b>아타미 시내</b><p>14일 오전·오후 관광은 택시나 버스를 개별 결제하면 충분하다. 18:00 저녁 전까지 후루야로 돌아온다.</p></div>
@@ -1054,7 +1073,7 @@
         <div class="sources">
           <h2>사진 출처</h2>
           <ol><li><a href="https://travel.rakuten.com/contents/usa/en-us/guide/atami-onsen-guide/" target="_blank" rel="noopener">Rakuten Travel · 아타미 전경</a></li><li><a href="https://japanunfolded.com/category/destinations/chubu-region/shizuoka-prefecture/izu-peninsula/atami/" target="_blank" rel="noopener">Japan Unfolded · 기노미야 신사</a></li><li><a href="https://www.findhouse.jp/" target="_blank" rel="noopener">Findhouse · 아타미 선비치</a></li><li><a href="https://morozumi.tokyo/photo/work-s-typ006-still-2026-1-1/akihabara" target="_blank" rel="noopener">Morozumi Tokyo · 아키하바라 거리</a></li></ol>
-          <p class="asof">일정 업데이트: 2026년 12월 11일. 열차 운행 시각과 후루야 예약 세부 조건은 출발 전에 재확인한다.</p>
+          <p class="asof">일정 업데이트: 2026년 12월 11일. 승강장 번호는 JR동일본·게이큐 공식 안내로 확인했다(하네다 T3 게이큐 2번, 시나가와 JR 1·4번, 아키하바라 JR 3·4번, 시나가와 게이큐 1번). 열차 운행 시각과 후루야 예약 세부 조건은 출발 전에 재확인한다.</p>
         </div>
       </div>
     </section>
